@@ -1,7 +1,7 @@
 # EX 1 You’re creating a health monitoring device which stores several sensor readings in an array. To determine the minimum value (e.g., lowest heartbeat), implement a recursive method.
 ## DATE: 10.12.2026
-## Developed by: HARISELVAN S
-## RegisterNumber: 212224040103
+## Developed by: VENKATACHALAM S
+## RegisterNumber: 212224220121
 ## AIM:
 To write a JAVA program To determine the minimum value (e.g., lowest heartbeat), implement a recursive method.
 
